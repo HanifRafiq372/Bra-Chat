@@ -1,0 +1,6 @@
+{
+  "name": "Bra Chat",
+  "description": "Platform chatting modern terlimitasi mirip WhatsApp dengan pendaftaran nomor telepon/Google, pesan teks/gambar/suara real-time, dan fitur panggilan suara.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
